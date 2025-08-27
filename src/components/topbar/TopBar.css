@@ -1,0 +1,54 @@
+.topbar-container {
+  background-color: var(--secondary);
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1.5rem;
+  color: white;
+  position: fixed; 
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000; /* debajo del navbar */
+  padding-left: 220px; /* espacio para que la curva del navbar no se superponga mal */
+}
+
+.topbar-left a {
+  color: white;
+  text-decoration: none;
+  margin-right: 1rem;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.topbar-left a:hover {
+  color: #aadfff;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.icon-button {
+  background-color: var(--primary);
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-size: 1.2rem;
+}
+
+.icon-button:hover {
+  background-color: #7da3d2;
+  transform: scale(1.05);
+}
